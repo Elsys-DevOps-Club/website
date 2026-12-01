@@ -5,6 +5,7 @@ title: Какво се случва на един сървър
 speaker: Кирил Рангелов
 room: "17"
 status: planned
+image: ../../assets/meetings/server-basics.png
 ---
 
 Ако сте писали код, най-вероятно е било само на вашата машина: никой друг не
