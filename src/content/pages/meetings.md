@@ -3,7 +3,7 @@ kind: meetings
 title: Срещи
 description: Предстоящи и архив на минали срещи.
 prompt: ~/devops/meetings $
-lead: Срещите се провеждат след часовете, веднъж на една-две седмици. За повече подробности следи [Discord].
+lead: Срещите са предимно в събота. Датите и часовете се обявяват в [Discord].
 upcoming: Предстоящи
 past: Досега
 plannedStatus: Scheduled
