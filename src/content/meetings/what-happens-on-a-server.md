@@ -5,8 +5,8 @@ title: Какво се случва на един сървър
 speaker: Кирил Рангелов
 room: "17"
 status: past
-materials: https://github.com/Elsys-DevOps-Club/server-basics
-image: ../../assets/meetings/server-basics.png
+materials: https://github.com/Elsys-DevOps-Club/what-happens-on-a-server
+image: ../../assets/meetings/what-happens-on-a-server.png
 ---
 
 Сървърът не е специална машина, а чужда машина, която работи постоянно и е
