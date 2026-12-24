@@ -67,5 +67,6 @@ by hand.
   anchor; CI fails the pull request that does it.
 - Write a commit body or a trailer, `Co-Authored-By` included.
 - Change the contact email in one place only. It lives in three:
-  `src/content/home.md`, `.github/CONTRIBUTING.md` and
-  `.github/CODE_OF_CONDUCT.md`.
+  `src/content/home.md`, `.github/CONTRIBUTING.md` and the
+  [`CODE_OF_CONDUCT.md`](https://github.com/Elsys-DevOps-Club/.github/blob/main/CODE_OF_CONDUCT.md)
+  shared by the whole organization.
