@@ -36,3 +36,7 @@ bun run dev     # http://localhost:4321
 | [`AGENTS.md`](AGENTS.md) | инварианти |
 | [`src/content.config.ts`](src/content.config.ts) | схемата на съдържанието в сайта |
 | [`src/pages/`](src/pages/) | страниците на сайта |
+
+## Лиценз
+
+Лицензирането следва спецификацията [REUSE](https://reuse.software).

@@ -33,8 +33,7 @@ by hand.
   Adding a string to a template is the one refactor that breaks the handover
   promise: the next maintainer edits Markdown, not templates.
 - **`public/brand/colors.css` is vendored verbatim.** The rule and its reason
-  sit next to the file, in
-  [`public/brand/COPYRIGHT.txt`](public/brand/COPYRIGHT.txt).
+  are in [`docs/brand.md`](docs/brand.md).
 - **No Tailwind, no UI framework.** Refused deliberately: at this size it adds
   configuration without benefit. Hand-written CSS with custom properties.
 - **Biome owns formatting.** Do not hand-format; run `bun run format`. Do not
